@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5eee3">
+  <title>For My Dearest — A Little Story of Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Italianno&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="corner-ornament corner-top" aria-hidden="true">❧</div>
+  <div class="corner-ornament corner-bottom" aria-hidden="true">❧</div>
+
+  <section id="passwordScreen" class="screen password-screen">
+    <div class="login-card">
+      <div class="crest" aria-hidden="true"><span>♡</span></div>
+      <p class="eyebrow">A PRIVATE LETTER</p>
+      <h1>To My Dearest</h1>
+      <div class="ornament-rule"><span>✦</span></div>
+      <p class="login-copy">Sebuah kisah kecil telah disiapkan untukmu.<br>Masukkan sandinya, lalu mari kita mulai.</p>
+      <form id="passwordForm" class="password-form">
+        <label class="sr-only" for="passwordInput">Password</label>
+        <input id="passwordInput" type="password" inputmode="numeric" maxlength="12" placeholder="Masukkan password" autocomplete="off">
+        <p id="passwordMessage" class="form-message" aria-live="polite"></p>
+        <button class="primary-button" type="submit">Buka Surat <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="login-foot">With all my love</p>
+    </div>
+  </section>
+
+  <section id="loadingScreen" class="screen loading-screen hidden">
+    <div class="loading-seal">W <span>♡</span> S</div>
+    <p class="eyebrow">A MOMENT, PLEASE</p>
+    <h2>Menyiapkan cerita kita</h2>
+    <div class="loading-line"><span></span></div>
+    <p class="loading-note">Satu per satu kenangan sedang dibuka.</p>
+  </section>
+
+  <main id="mainWebsite" class="hidden">
+    <header class="site-header">
+      <div class="header-mark">W <span>✦</span> S</div>
+      <div class="header-label">THE CHRONICLES OF US</div>
+      <button id="musicToggle" class="music-button" type="button" aria-label="Putar musik" title="Musik">♫</button>
+    </header>
+
+    <div class="progress-wrap" aria-label="Progress halaman">
+      <div id="progressBar" class="progress-bar"></div>
+    </div>
+
+    <section class="story-shell">
+      <div class="story-topline"><span id="pageCounter">01 / 08</span><span>EST. 16 JUNE 2026</span></div>
+
+      <article class="story-page active" data-page="0">
+        <div class="page-kicker">A DAY WORTH CELEBRATING</div>
+        <div class="hero-emblem">♡</div>
+        <h2 class="hero-title">Happy Anniversary,<br><em>Sayangku.</em></h2>
+        <p class="hero-subtitle">Untuk seseorang yang membuat hari-hariku terasa lebih berarti.</p>
+        <div class="gold-divider"><span>✦</span></div>
+        <p class="body-copy centered">Hari ini bukan sekadar tentang bertambahnya waktu. Ini tentang semua cerita yang telah kita tulis bersama, dan cerita indah yang masih menunggu untuk kita jalani.</p>
+        <div class="counter-card">
+          <p class="counter-label">OUR TIME TOGETHER</p>
+          <div id="relationshipCounter" class="counter-grid">
+            <div><strong>0</strong><span>Hari</span></div>
+            <div><strong>00</strong><span>Jam</span></div>
+            <div><strong>00</strong><span>Menit</span></div>
+            <div><strong>00</strong><span>Detik</span></div>
+          </div>
+          <p class="counter-foot">Since the day our story began</p>
+        </div>
+        <p class="signature">With love, Wisnuchuun</p>
+      </article>
+
+      <article class="story-page" data-page="1">
+        <div class="page-kicker">CHAPTER I · A LETTER</div>
+        <h2 class="page-title">Untuk Perempuanku</h2>
+        <p class="letter-salutation">Sayangku yang paling berharga,</p>
+        <p class="body-copy">Aku mungkin bukan seseorang yang selalu pandai menyusun kata. Ada banyak hal yang kadang hanya bisa kusimpan dalam hati, padahal ingin sekali kusampaikan kepadamu.</p>
+        <p class="body-copy">Terima kasih sudah hadir dan menjadi bagian dari hari-hariku. Hal-hal sederhana bersamamu sering kali berubah menjadi kenangan yang ingin kuulang. Caramu bercerita, tawamu, bahkan obrolan kecil yang tidak ke mana-mana, semuanya punya tempat tersendiri bagiku.</p>
+        <p class="body-copy">Aku tidak ingin menjanjikan bahwa setiap hari akan selalu mudah. Namun, aku ingin terus belajar menjadi seseorang yang bisa kamu percaya, tempat kamu pulang, dan teman untuk melewati banyak hal.</p>
+        <p class="letter-signature">Selalu dengan kasih,<br><span>Wisnuchuun</span></p>
+      </article>
+
+      <article class="story-page" data-page="2">
+        <div class="page-kicker">CHAPTER II · OUR PROMISE</div>
+        <h2 class="page-title">Hal yang Ingin Kujaga</h2>
+        <div class="quote-mark">“</div>
+        <p class="featured-quote">Aku tidak mencari kisah yang sempurna. Aku hanya ingin kisah yang nyata, yang di dalamnya kita tetap memilih satu sama lain.</p>
+        <div class="gold-divider"><span>✦</span></div>
+        <p class="body-copy">Kalau suatu hari kita berbeda pendapat, semoga kita tidak lupa bahwa kita berada di sisi yang sama. Kalau ada hari yang melelahkan, semoga kita tetap punya ruang untuk saling mendengarkan.</p>
+        <p class="body-copy">Aku ingin merayakan hal-hal besar bersamamu, tetapi aku juga ingin hadir dalam hal-hal kecil: menemani ceritamu, mendukung impianmu, dan membuatmu merasa disayangi tanpa harus memintanya.</p>
+        <p class="body-copy">Terima kasih karena sudah berjalan sejauh ini bersamaku, Sayang.</p>
+        <p class="letter-signature">Your person, always.</p>
+      </article>
+
+      <article class="story-page memory-page" data-page="3">
+        <div class="page-kicker">CHAPTER III · A MEMORY</div>
+        <h2 class="page-title">Satu dari Banyak Kenangan</h2>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata" poster="">
+            <source src="assets/videos/video-1.mp4" type="video/mp4">
+            Browser kamu tidak mendukung video.
+          </video>
+          <span class="frame-caption">MEMORY NO. 01</span>
+        </div>
+        <p class="memory-caption">Ada momen yang mungkin terlihat biasa bagi orang lain, tetapi selalu berhasil membuatku tersenyum saat mengingatnya.</p>
+      </article>
+
+      <article class="story-page memory-page" data-page="4">
+        <div class="page-kicker">CHAPTER IV · A MEMORY</div>
+        <h2 class="page-title">Momen yang Kusimpan</h2>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata">
+            <source src="assets/videos/video-2.mp4" type="video/mp4">
+            Browser kamu tidak mendukung video.
+          </video>
+          <span class="frame-caption">MEMORY NO. 02</span>
+        </div>
+        <p class="memory-caption">Setiap kali melihat ini, aku kembali diingatkan betapa beruntungnya aku bisa mengenalmu dan membuat kenangan bersamamu.</p>
+      </article>
+
+      <article class="story-page memory-page" data-page="5">
+        <div class="page-kicker">CHAPTER V · A MEMORY</div>
+        <h2 class="page-title">Dan Cerita Berlanjut</h2>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata">
+            <source src="assets/videos/video-3.mp4" type="video/mp4">
+            Browser kamu tidak mendukung video.
+          </video>
+          <span class="frame-caption">MEMORY NO. 03</span>
+        </div>
+        <p class="memory-caption">Semoga ini hanya sebagian kecil dari banyak hal indah yang masih akan kita rekam bersama.</p>
+      </article>
+
+      <article class="story-page quiz-page" data-page="6">
+        <div class="page-kicker">CHAPTER VI · A LITTLE QUESTION</div>
+        <div class="quiz-seal">?</div>
+        <h2 class="page-title">Satu Pertanyaan Untukmu</h2>
+        <p class="quiz-intro">Tebak yah, Sayangku.</p>
+        <p class="quiz-question">Seberapa besar cinta cowokmu terhadap dirimu?</p>
+        <div class="answer-list">
+          <button class="answer-button" data-answer="a" type="button"><span>A</span> 50%</button>
+          <button class="answer-button" data-answer="b" type="button"><span>B</span> 100%</button>
+          <button class="answer-button" data-answer="c" type="button"><span>C</span> 1000%</button>
+          <button class="answer-button" data-answer="d" type="button"><span>D</span> Anlimitit</button>
+        </div>
+        <p id="quizMessage" class="quiz-message" aria-live="polite"></p>
+        <button id="quizContinue" class="primary-button hidden" type="button">Oke, lanjutkan <span>↗</span></button>
+      </article>
+
+      <article class="story-page closing-page" data-page="7">
+        <div class="page-kicker">THE LAST PAGE · BUT NOT THE END</div>
+        <div class="closing-emblem">❧</div>
+        <h2 class="page-title">Sampai Cerita Kita Berikutnya</h2>
+        <p class="body-copy">Sayang, maaf untuk hal-hal yang pernah membuatmu kecewa, untuk kata-kata yang kurang tepat, atau sikapku yang belum selalu bisa memahami perasaanmu. Aku masih belajar, dan aku ingin terus memperbaiki diri.</p>
+        <p class="body-copy">Aku berharap kita bisa tumbuh bersama, saling menguatkan, dan tidak lelah merawat hubungan ini. Semoga lebih banyak tawa, perjalanan, cerita, dan hari-hari baik yang menunggu kita di depan.</p>
+        <p class="body-copy">Terima kasih sudah menjadi bagian dari hidupku. Terima kasih sudah memilih untuk tetap ada. Aku menyayangimu, hari ini dan di hari-hari setelahnya.</p>
+        <div class="gold-divider"><span>✦</span></div>
+        <p class="closing-final">Happy Anniversary, Sayangku.</p>
+        <p class="signature">Dari seseorang yang selalu memilihmu,<br><strong>Wisnuchuun</strong></p>
+        <button id="replayButton" class="text-button" type="button">Baca kembali dari awal ↶</button>
+      </article>
+
+      <div class="page-actions">
+        <button id="prevButton" class="nav-button" type="button" disabled><span>←</span> Sebelumnya</button>
+        <button id="giftButton" class="gift-button" type="button" aria-label="Buka hadiah kecil" title="Buka hadiah">✧</button>
+        <button id="nextButton" class="nav-button" type="button">Berikutnya <span>→</span></button>
+      </div>
+      <p class="page-hint">A little story, made just for you.</p>
+    </section>
+
+    <footer class="site-footer">MADE WITH LOVE · 2026</footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="giftModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="giftTitle">
+    <div class="modal-card">
+      <button id="closeGift" class="modal-close" type="button" aria-label="Tutup">×</button>
+      <div class="gift-seal">♡</div>
+      <p class="eyebrow">A LITTLE TOKEN</p>
+      <h2 id="giftTitle">Untukmu</h2>
+      <img id="giftSticker" src="assets/stickers/sticker-1.jpg" alt="Hadiah kecil untukmu">
+      <p>Hal kecil ini mengingatkanku padamu.</p>
+    </div>
+  </div>
+
+  <audio id="backgroundMusic" src="assets/music/romantic.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
